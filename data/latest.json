@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:13:36+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:12:52+09:00",
   "ok_count": 15,
   "total": 15,
   "items": [
@@ -8,8 +8,8 @@
       "label": "日経225",
       "ok": true,
       "errors": [],
-      "value": "60,632.73円（12/2終値）",
-      "change": "前日比 +276.88円（+0.46%）",
+      "value": "61,609.90円（12/3終値）",
+      "change": "前日比 +977.17円（+1.61%）",
       "source": "日経の指数公式サイト",
       "source_url": "https://indexes.nikkei.co.jp/nkave"
     },
@@ -17,8 +17,8 @@
       "label": "日経225先物（シカゴCME円建てで代用）",
       "ok": true,
       "errors": [],
-      "value": "61,160円（12/3 06:03時点）",
-      "change": "前営業日終値比 -30円（-0.05%）",
+      "value": "61,780円（12/4 06:02時点）",
+      "change": "前営業日終値比 +630円（+1.03%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -26,8 +26,8 @@
       "label": "TOPIX",
       "ok": true,
       "errors": [],
-      "value": "3,917.10（12/2終値）",
-      "change": "前日比 +12.09ポイント（+0.31%）",
+      "value": "3,985.45（12/3終値）",
+      "change": "前日比 +68.35ポイント（+1.74%）",
       "source": "松井証券 TOPIX時系列",
       "source_url": "https://finance.matsui.co.jp/stock/.TOPX/daily-bar/index"
     },
@@ -35,8 +35,8 @@
       "label": "グロース250",
       "ok": true,
       "errors": [],
-      "value": "689.31（12/2終値）",
-      "change": "前日比 +12.09ポイント（+1.79%）",
+      "value": "715.82（12/3終値）",
+      "change": "前日比 +26.51ポイント（+3.85%）",
       "source": "松井証券 グロース250時系列",
       "source_url": "https://finance.matsui.co.jp/stock/.MTHR/daily-bar/index"
     },
@@ -44,8 +44,8 @@
       "label": "NYダウ",
       "ok": true,
       "errors": [],
-      "value": "51,257.32ドル（12/2終値）",
-      "change": "前日比 +321.99ドル（+0.63%）",
+      "value": "51,156.87ドル（12/3終値）",
+      "change": "前日比 -100.45ドル（-0.20%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -53,8 +53,8 @@
       "label": "NASDAQ",
       "ok": true,
       "errors": [],
-      "value": "24,689.01（12/2終値）",
-      "change": "前日比 -111.04ポイント（-0.45%）",
+      "value": "24,773.02（12/3終値）",
+      "change": "前日比 +84.01ポイント（+0.34%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -62,8 +62,8 @@
       "label": "ドル円",
       "ok": true,
       "errors": [],
-      "value": "160.84円（12/3 06:13時点）",
-      "change": "前営業日終値比 +1.23円（+0.77%）",
+      "value": "160.85円（12/4 06:12時点）",
+      "change": "前営業日終値比 +0.14円（+0.09%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -71,8 +71,8 @@
       "label": "日本国債10年利回り",
       "ok": true,
       "errors": [],
-      "value": "2.724%（12/1）",
-      "change": "前日比 +1.4bp",
+      "value": "2.783%（12/2）",
+      "change": "前日比 +5.9bp",
       "source": "財務省 国債金利情報",
       "source_url": "https://www.mof.go.jp/jgbs/reference/interest_rate/"
     },
@@ -80,8 +80,8 @@
       "label": "米国債10年利回り",
       "ok": true,
       "errors": [],
-      "value": "5.076%（12/2）",
-      "change": "前日比 +2.2bp",
+      "value": "5.076%（12/3）",
+      "change": "前日比 -0.0bp",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -89,8 +89,8 @@
       "label": "SOX（PHL半導体指数）",
       "ok": true,
       "errors": [],
-      "value": "9,626.80（12/2終値）",
-      "change": "前日比 -256.39ポイント（-2.59%）",
+      "value": "10,002.29（12/3終値）",
+      "change": "前日比 +375.49ポイント（+3.90%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -98,8 +98,8 @@
       "label": "WTI原油先物",
       "ok": true,
       "errors": [],
-      "value": "87.46ドル（12/2終値）",
-      "change": "前日比 +1.05ドル（+1.22%）",
+      "value": "84.29ドル（12/3終値）",
+      "change": "前日比 -2.70ドル（-3.10%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -107,8 +107,8 @@
       "label": "VIX恐怖指数",
       "ok": true,
       "errors": [],
-      "value": "18.35（12/2終値）",
-      "change": "前日比 -0.91ポイント（-4.72%）",
+      "value": "18.45（12/3終値）",
+      "change": "前日比 +0.07ポイント（+0.38%）",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/"
     },
@@ -116,8 +116,8 @@
       "label": "騰落レシオ（東証プライム）",
       "ok": true,
       "errors": [],
-      "value": "25日 94.26%・10日 96.77%・6日 146.75%（12/2時点、25日は中立圏）",
-      "change": "前日比 25日 +1.30ポイント・10日 +16.55ポイント・6日 -0.02ポイント",
+      "value": "25日 98.64%・10日 117.70%・6日 157.81%（12/3時点、25日は中立圏）",
+      "change": "前日比 25日 +4.39ポイント・10日 +20.93ポイント・6日 +11.05ポイント",
       "source": "日本取引所グループ 商況プリント（値上り・値下り銘柄数から計算）",
       "source_url": "https://www.jpx.co.jp/markets/equities/volume-and-value/"
     },
@@ -125,8 +125,8 @@
       "label": "日経平均ボラティリティー・インデックス（日経VI）",
       "ok": true,
       "errors": [],
-      "value": "31.25（12/2終値）",
-      "change": "前日比 -1.85ポイント（-5.59%）",
+      "value": "22.07（12/3終値）",
+      "change": "前日比 -9.18ポイント（-29.38%）",
       "source": "日経の指数公式サイト",
       "source_url": "https://indexes.nikkei.co.jp/nkave"
     },
@@ -134,12 +134,12 @@
       "label": "Fear & Greed指数（CNN）",
       "ok": true,
       "errors": [],
-      "value": "32.4（12/3 06:03時点）",
-      "change": "前日 35.0、区分 Fear（恐怖）",
+      "value": "46.9（12/4 05:59時点）",
+      "change": "前日 32.4、区分 Neutral（中立）",
       "source": "CNN Fear & Greed Index",
       "source_url": "https://edition.cnn.com/markets/fear-and-greed"
     }
   ],
-  "snapshot_markdown": "## ■ マーケット・スナップショット\n\n1. **日経225**｜60,632.73円（12/2終値） ／ 前日比 +276.88円（+0.46%）\n2. **日経225先物（シカゴCME円建てで代用）**｜61,160円（12/3 06:03時点） ／ 前営業日終値比 -30円（-0.05%）\n3. **TOPIX**｜3,917.10（12/2終値） ／ 前日比 +12.09ポイント（+0.31%）\n4. **グロース250**｜689.31（12/2終値） ／ 前日比 +12.09ポイント（+1.79%）\n5. **NYダウ**｜51,257.32ドル（12/2終値） ／ 前日比 +321.99ドル（+0.63%）\n6. **NASDAQ**｜24,689.01（12/2終値） ／ 前日比 -111.04ポイント（-0.45%）\n7. **ドル円**｜160.84円（12/3 06:13時点） ／ 前営業日終値比 +1.23円（+0.77%）\n8. **日本国債10年利回り**｜2.724%（12/1） ／ 前日比 +1.4bp\n9. **米国債10年利回り**｜5.076%（12/2） ／ 前日比 +2.2bp\n10. **SOX（PHL半導体指数）**｜9,626.80（12/2終値） ／ 前日比 -256.39ポイント（-2.59%）\n11. **WTI原油先物**｜87.46ドル（12/2終値） ／ 前日比 +1.05ドル（+1.22%）\n12. **VIX恐怖指数**｜18.35（12/2終値） ／ 前日比 -0.91ポイント（-4.72%）\n13. **騰落レシオ（東証プライム）**｜25日 94.26%・10日 96.77%・6日 146.75%（12/2時点、25日は中立圏） ／ 前日比 25日 +1.30ポイント・10日 +16.55ポイント・6日 -0.02ポイント\n14. **日経平均ボラティリティー・インデックス（日経VI）**｜31.25（12/2終値） ／ 前日比 -1.85ポイント（-5.59%）\n15. **Fear & Greed指数（CNN）**｜32.4（12/3 06:03時点） ／ 前日 35.0、区分 Fear（恐怖）",
+  "snapshot_markdown": "## ■ マーケット・スナップショット\n\n1. **日経225**｜61,609.90円（12/3終値） ／ 前日比 +977.17円（+1.61%）\n2. **日経225先物（シカゴCME円建てで代用）**｜61,780円（12/4 06:02時点） ／ 前営業日終値比 +630円（+1.03%）\n3. **TOPIX**｜3,985.45（12/3終値） ／ 前日比 +68.35ポイント（+1.74%）\n4. **グロース250**｜715.82（12/3終値） ／ 前日比 +26.51ポイント（+3.85%）\n5. **NYダウ**｜51,156.87ドル（12/3終値） ／ 前日比 -100.45ドル（-0.20%）\n6. **NASDAQ**｜24,773.02（12/3終値） ／ 前日比 +84.01ポイント（+0.34%）\n7. **ドル円**｜160.85円（12/4 06:12時点） ／ 前営業日終値比 +0.14円（+0.09%）\n8. **日本国債10年利回り**｜2.783%（12/2） ／ 前日比 +5.9bp\n9. **米国債10年利回り**｜5.076%（12/3） ／ 前日比 -0.0bp\n10. **SOX（PHL半導体指数）**｜10,002.29（12/3終値） ／ 前日比 +375.49ポイント（+3.90%）\n11. **WTI原油先物**｜84.29ドル（12/3終値） ／ 前日比 -2.70ドル（-3.10%）\n12. **VIX恐怖指数**｜18.45（12/3終値） ／ 前日比 +0.07ポイント（+0.38%）\n13. **騰落レシオ（東証プライム）**｜25日 98.64%・10日 117.70%・6日 157.81%（12/3時点、25日は中立圏） ／ 前日比 25日 +4.39ポイント・10日 +20.93ポイント・6日 +11.05ポイント\n14. **日経平均ボラティリティー・インデックス（日経VI）**｜22.07（12/3終値） ／ 前日比 -9.18ポイント（-29.38%）\n15. **Fear & Greed指数（CNN）**｜46.9（12/4 05:59時点） ／ 前日 32.4、区分 Neutral（中立）",
   "sources_markdown": "出典:\n- [日経の指数公式サイト](https://indexes.nikkei.co.jp/nkave)\n- [Yahoo Finance](https://finance.yahoo.com/)\n- [松井証券 TOPIX時系列](https://finance.matsui.co.jp/stock/.TOPX/daily-bar/index)\n- [松井証券 グロース250時系列](https://finance.matsui.co.jp/stock/.MTHR/daily-bar/index)\n- [財務省 国債金利情報](https://www.mof.go.jp/jgbs/reference/interest_rate/)\n- [日本取引所グループ 商況プリント（値上り・値下り銘柄数から計算）](https://www.jpx.co.jp/markets/equities/volume-and-value/)\n- [CNN Fear & Greed Index](https://edition.cnn.com/markets/fear-and-greed)"
 }
